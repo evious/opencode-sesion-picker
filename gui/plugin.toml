@@ -1,0 +1,6 @@
+id = "project-sessions"
+name = "Project Sessions"
+version = "0.2.0"
+contract = "1.20"
+description = "Elige un proyecto y abre una de sus sesiones o inicia una nueva"
+entry = "init.js"

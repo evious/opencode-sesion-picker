@@ -1,0 +1,47 @@
+{
+  "name": "opencode-sesion-picker",
+  "version": "0.2.0",
+  "description": "OpenCode Desktop plugin to open the sessions of the currently selected project or start a new one",
+  "license": "MIT",
+  "author": "Fran Carlos <francarlos803@gmail.com>",
+  "homepage": "https://github.com/evious/opencode-sesion-picker#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evious/opencode-sesion-picker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/evious/opencode-sesion-picker/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "project-sessions",
+    "sessions",
+    "session-picker",
+    "project-switcher",
+    "tabs",
+    "wsl"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "src",
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "^2.6.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/plugin.test.cjs",
+    "prepublishOnly": "npm test"
+  }
+}
